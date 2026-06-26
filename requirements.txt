@@ -1,0 +1,27 @@
+﻿# My AI Toolkit Dependencies
+
+# Core
+argparse
+pathlib
+json
+hashlib
+datetime
+
+# Data Analysis
+statistics
+csv
+collections
+
+# Code Analysis
+ast
+re
+
+# Optional: For real web research (uncomment if needed)
+# requests
+# beautifulsoup4
+# selenium
+
+# Optional: For data visualization (uncomment if needed)
+# matplotlib
+# pandas
+# seaborn
